@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+jwt-local.properties
+.env
+
+jwt-local.properties
+.idea/
+target/

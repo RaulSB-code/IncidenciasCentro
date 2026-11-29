@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Incidencias del centro</title><link rel="stylesheet" href="estilos.css"><script src="app.js" defer></script></head>
+<body><header><div><small>GESTIÓN DEL CENTRO</small><h1>Incidencias</h1></div><div id="sesion"></div><button id="salir" hidden>Cerrar sesión</button></header>
+<main><p id="mensaje" role="status" aria-live="polite"></p>
+<section id="acceso" class="dos">
+<form id="login"><h2>Iniciar sesión</h2><label>Correo <input type="email" name="email" required></label><label>Contraseña <input type="password" name="password" required></label><button>Entrar</button></form>
+<form id="registro"><h2>Registrarse</h2><label>Nombre <input name="nombre" required maxlength="100"></label><label>Correo <input type="email" name="email" required></label><label>Contraseña <input type="password" name="password" required minlength="6" maxlength="72"></label><button>Crear cuenta</button></form></section>
+<section id="panel" hidden><form id="crear"><h2>Nueva incidencia</h2><label>Título <input name="titulo" required maxlength="150"></label><label>Descripción <textarea name="descripcion" required maxlength="2000"></textarea></label><button>Registrar incidencia</button></form>
+<section class="bloque"><div class="fila"><h2 id="tituloLista">Incidencias</h2><button id="actualizar">Actualizar</button></div><div id="incidencias"></div></section>
+<section id="admin" class="bloque" hidden><h2>Administración de usuarios</h2><div id="usuarios"></div></section></section></main></body></html>
